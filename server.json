@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/xiezhi-organizer",
+  "description": "Agent dispatch runtime with layered parallel execution, self-healing and artifact acceptance.",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "xiezhi-organizer",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio",
+        "command": "xiezhi-mcp"
+      }
+    }
+  ]
+}

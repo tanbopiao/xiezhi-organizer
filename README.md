@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/xiezhi-organizer -->
 # 獬豸 Xiezhi — 智能体派单验收运行时
 
 > **跑完 ≠ 成功。** 任务只有在其声明的产物文件真实落盘后才算通过。
