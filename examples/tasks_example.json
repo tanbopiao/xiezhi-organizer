@@ -1,0 +1,32 @@
+[
+  {
+    "task_id": "draft_outline",
+    "task_name": "生成大纲",
+    "capability": "text_generate",
+    "inputs": {"plan": "ok", "latency": 0.1}
+  },
+  {
+    "task_id": "render_hero",
+    "task_name": "渲染主图",
+    "capability": "image_generate",
+    "deps": ["draft_outline"],
+    "verify_artifacts": true,
+    "inputs": {"plan": "ok", "latency": 0.1, "artifacts": ["/tmp/xiezhi-demo/hero.png"]}
+  },
+  {
+    "task_id": "render_banner",
+    "task_name": "渲染横幅",
+    "capability": "image_generate",
+    "deps": ["draft_outline"],
+    "verify_artifacts": true,
+    "inputs": {"plan": "ok", "latency": 0.1, "artifacts": ["/tmp/xiezhi-demo/banner.png"]}
+  },
+  {
+    "task_id": "final_cut",
+    "task_name": "合成视频",
+    "capability": "video_generate",
+    "deps": ["render_hero", "render_banner"],
+    "verify_artifacts": true,
+    "inputs": {"plan": "ok", "latency": 0.1, "artifacts": ["/tmp/xiezhi-demo/final.mp4"]}
+  }
+]
