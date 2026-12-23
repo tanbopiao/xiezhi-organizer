@@ -1,0 +1,13 @@
+# xiezhi-organizer
+
+> 獬豸 Xiezhi 替你验收，而不是听执行器自报家门。任务只有在其声明的产物文件真实落盘后才算通过。
+
+## 产品
+
+- xiezhi-organizer: 智能体派单验收运行时：依赖分层并行＋错误码自愈＋产物验收（跑完≠成功，产物真实落盘才算通过），CLI/HTTP/MCP 三形态，485 行核心零第三方依赖。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现

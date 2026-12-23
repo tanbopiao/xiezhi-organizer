@@ -70,6 +70,15 @@ xiezhi-mcp
 
 提供三个工具：`xiezhi_run`（批量派单）、`xiezhi_selftest`（自检）、`xiezhi_validate`（只校验分层不执行）。
 
+## Agent 一键接入
+
+```bash
+pip install xiezhi-organizer
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 任务字段
 
 | 字段 | 必填 | 说明 |
